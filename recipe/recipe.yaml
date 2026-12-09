@@ -1,6 +1,6 @@
 context:
   name: panel-tiles
-  version: "0.6.0"
+  version: "0.7.0"
 
 package:
   name: ${{ name }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/panel_tiles-${{ version }}.tar.gz
-  sha256: c45ec53527fa23f19f46810a9e68942ff3cc88ba6bfdefae3f568fdfe8752ebc
+  sha256: d0cdcd3f02feba80650f50a483bf5453512fcf5fa0fa5d4395e4ae62095f7624
 
 build:
   noarch: python
